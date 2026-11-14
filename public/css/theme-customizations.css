@@ -1,0 +1,13 @@
+.no-wrap, td.no-wrap, th {
+    text-wrap: avoid !important;
+    white-space: nowrap
+}
+
+@media screen and (min-width: 1366px) and (max-width: 1920px) {
+    body {
+        mso-page-scale: 75%;
+        zoom: 75%;
+        --moz-zoom: 75%;
+        --webkit-zoom: 75%;
+    }
+}
