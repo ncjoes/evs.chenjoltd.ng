@@ -309,7 +309,7 @@
     </div>
 
     @if(strlen($whatsapp_number))
-        <a href="https://wa.me/c/{{$whatsapp_number}}" target="_blank" class="float">
+        <a href="https://wa.me/{{$whatsapp_number}}" target="_blank" class="float">
             Chat <span class="my-float"><i class="fab fa-whatsapp"></i></span>
         </a>
     @endif
