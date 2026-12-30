@@ -60,7 +60,8 @@ class ProductController extends Controller
             case 'newest':
             default:
             {
-                $results = $results->orderByDesc('manufacture_year')->orderByDesc('popularity');
+                //$results = $results->orderByDesc('manufacture_year')->orderByDesc('popularity');
+                $results = $results->inRandomOrder();
                 break;
             }
         }
