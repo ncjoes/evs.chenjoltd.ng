@@ -95,10 +95,10 @@
 
                             <!-- Price -->
                             <div class="mb-7">
-                                <p class="lead text-center alert alert-info">Kindly contact us for current pricing information.</p>
+                                <!--<p class="lead text-center alert alert-info">Kindly contact us for current pricing information.</p>-->
 
-                                <!--
                                 <span class="ml-1 font-size-h5 font-weight-bolder text-primary">{{$product->getPrizeStr()}}</span>
+                                <!--
                                 <span class="font-size-lg font-weight-bold text-gray-350 text-decoration-line-through">{{$product->getPrizeStr()}}</span>
                                 <span class="font-size-sm ml-1">(In Stock)</span>
                                 -->

@@ -48,7 +48,7 @@
         <div class="font-weight-bold">
             <a class="text-body" href="{{$product->public_url}}">{{$product->name}}</a>
         </div>
-        <!--<div class="font-weight-bold text-muted">{{$product->getPrizeStr()}}</div>-->
+        <div class="font-weight-bold text-muted">{{$product->getPrizeStr()}}</div>
     </div>
 
 </div>
